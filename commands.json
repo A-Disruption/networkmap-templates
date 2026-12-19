@@ -1,0 +1,56 @@
+{
+  "lldp": [
+    "show lldp neighbors",
+    "show lldp neighbors detail",
+    "show lldp neighbors detailed",
+    "show lldp info remote-device",
+    "show lldp info remote-device detail",
+    "show lldp neighbor-info",
+    "show lldp neighbor-info detail",
+    "display lldp neighbor brief",
+    "display lldp neighbor"
+  ],
+  "cdp": [
+    "show cdp neighbors",
+    "show cdp neighbors detail"
+  ],
+  "mac": [
+    "show mac address-table",
+    "show mac-address-table",
+    "show mac-address",
+    "show mac address-table dynamic",
+    "show ethernet-switching table",
+    "display mac-address",
+    "show bridge address-table"
+  ],
+  "status": [
+    "show interfaces status",
+    "show interface status",
+    "show interfaces brief",
+    "show interface brief",
+    "show interfaces terse",
+    "display interface brief"
+  ],
+  "vlan": [
+    "show vlan brief",
+    "show vlan",
+    "show vlans",
+    "show vlan port",
+    "show vlans detail",
+    "show interfaces switchport",
+    "show interface switchport",
+    "show vlans custom port id name status",
+    "display vlan brief"
+  ],
+  "running": [
+    "show running-config",
+    "show full-configuration",
+    "show config running",
+    "display current-configuration"
+  ],
+  "startup": [
+    "show startup-config",
+    "show config",
+    "display saved-configuration"
+  ]
+}

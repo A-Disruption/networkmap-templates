@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "meta": {
+        "id": "aruba-provision-mac",
+        "version": "1.0.0",
+        "vendor": "Aruba",
+        "os": "ArubaOS-Switch",
+        "models": [
+          "2530",
+          "2920",
+          "2930F",
+          "JL253A",
+          "JL254A",
+          "JL255A",
+          "JL256A"
+        ],
+        "firmware": [
+          "YA.16.*",
+          "WB.16.*",
+          "WC.16.*"
+        ],
+        "author": "NetworkMap"
+      },
+      "sha256": "71b5d5799491e93c9282dc676964564f4f6d66750c53b34699348eabd01e6f12",
+      "verified": false
+    }
+  ]
+}

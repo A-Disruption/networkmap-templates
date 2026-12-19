@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "meta": {
+    "id": "aruba-provision-mac",
+    "version": "1.0.0",
+    "vendor": "Aruba",
+    "os": "ArubaOS-Switch",
+    "models": [
+      "2530",
+      "2920",
+      "2930F",
+      "JL253A",
+      "JL254A",
+      "JL255A",
+      "JL256A"
+    ],
+    "firmware": [
+      "YA.16.*",
+      "WB.16.*",
+      "WC.16.*"
+    ],
+    "author": "NetworkMap"
+  },
+  "rules": [
+    {
+      "kind": "mac",
+      "command": "show mac-address",
+      "parser": {
+        "delimiter": "Whitespace",
+        "header_row": 2,
+        "confidence": 1,
+        "fields": [
+          {
+            "name": "mac",
+            "column": 0
+          },
+          {
+            "name": "interface",
+            "column": 1
+          },
+          {
+            "name": "vlan",
+            "column": 2
+          }
+        ]
+      }
+    }
+  ]
+}
